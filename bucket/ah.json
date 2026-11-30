@@ -1,10 +1,10 @@
 {
-    "version": "0.12.4",
+    "version": "0.12.5",
     "description": "Behavioral verification CLI for AI development workflows",
     "homepage": "https://github.com/charly-vibes/espectacular",
     "license": "MIT",
-    "url": "https://github.com/charly-vibes/espectacular/releases/download/v0.12.4/ah_0.12.4_windows_amd64.zip",
-    "hash": "sha256:431686cce39a4e5d96b8e838e877132de5df2b32d8124977b9902648d94339fb",
+    "url": "https://github.com/charly-vibes/espectacular/releases/download/v0.12.5/ah_0.12.5_windows_amd64.zip",
+    "hash": "sha256:e4adaef5941f6b4316f566d1db5b82916bdc213f175a8ec7e9f2a6a991785b13",
     "bin": [
         "ah.exe",
         "espectacular.exe"
