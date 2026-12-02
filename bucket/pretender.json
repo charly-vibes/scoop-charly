@@ -4,7 +4,7 @@
     "homepage": "https://github.com/charly-vibes/pretender",
     "license": "MIT",
     "url": "https://github.com/charly-vibes/pretender/releases/download/v0.14.0/pretender_0.14.0_windows_amd64.zip",
-    "hash": "sha256:b551624f180aaffe073bd1a4d10e10db3dea65cc99210b8109c726d748aa6f48",
+    "hash": "sha256:deeeed2c3a06e629898faee64e2b339949edd478c881e329e87ccb78fbf709e8",
     "bin": "pretender.exe",
     "checkver": {
         "github": "https://github.com/charly-vibes/pretender"
