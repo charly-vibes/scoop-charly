@@ -1,10 +1,10 @@
 {
-    "version": "0.14.1",
+    "version": "0.14.2",
     "description": "Orchestrator for the charly-vibes tool ecosystem",
     "homepage": "https://github.com/charly-vibes/dulce-de-leche",
     "license": "Apache-2.0",
-    "url": "https://github.com/charly-vibes/dulce-de-leche/releases/download/v0.14.1/ddl_0.14.1_windows_amd64.zip",
-    "hash": "sha256:a7fb32f491e36ed57a943d081c565ff9c0cbb132a880524f5fcf3aa2335ff533",
+    "url": "https://github.com/charly-vibes/dulce-de-leche/releases/download/v0.14.2/ddl_0.14.2_windows_amd64.zip",
+    "hash": "sha256:9f588464c991b49d9e5886564afb5e408e317f2540254f1e22661f0bf6394d1e",
     "bin": "ddl.exe",
     "checkver": {
         "github": "https://github.com/charly-vibes/dulce-de-leche"
