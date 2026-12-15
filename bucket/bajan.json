@@ -1,10 +1,10 @@
 {
-    "version": "0.4.1",
+    "version": "0.4.2",
     "description": "Spec-driven knowledge-graph pipeline CLI",
     "homepage": "https://github.com/charly-vibes/bajan",
     "license": "Apache-2.0",
-    "url": "https://github.com/charly-vibes/bajan/releases/download/v0.4.1/bajan_0.4.1_windows_amd64.zip",
-    "hash": "sha256:f7baa1dbb2769023a54e26b7dd3f12fbda7bdcbfdf0d20887bbe74c73c0a7041",
+    "url": "https://github.com/charly-vibes/bajan/releases/download/v0.4.2/bajan_0.4.2_windows_amd64.zip",
+    "hash": "sha256:2790dd4848cd545ef5daf54fa9523a24cdb18e4ad8457bef7552dfd618b91dd5",
     "bin": "bajan.exe",
     "checkver": {
         "github": "https://github.com/charly-vibes/bajan"
