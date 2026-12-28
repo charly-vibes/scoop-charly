@@ -1,10 +1,10 @@
 {
-    "version": "0.14.0",
+    "version": "0.15.0",
     "description": "Structural code-quality checker for multiple languages",
     "homepage": "https://github.com/charly-vibes/pretender",
     "license": "MIT",
-    "url": "https://github.com/charly-vibes/pretender/releases/download/v0.14.0/pretender_0.14.0_windows_amd64.zip",
-    "hash": "sha256:deeeed2c3a06e629898faee64e2b339949edd478c881e329e87ccb78fbf709e8",
+    "url": "https://github.com/charly-vibes/pretender/releases/download/v0.15.0/pretender_0.15.0_windows_amd64.zip",
+    "hash": "sha256:c670519f99e1a62f688a420cecf39c9d6d532320fbb613078417f4bcae165f8c",
     "bin": "pretender.exe",
     "checkver": {
         "github": "https://github.com/charly-vibes/pretender"
